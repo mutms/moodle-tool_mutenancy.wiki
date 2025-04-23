@@ -21,7 +21,7 @@ git clone -b MOODLE_405_STABLE https://github.com/mutms/moodle-tool_mulib.git ad
 ```shell
 git clone -b MOODLE_405_STABLE https://github.com/mutms/moodle-tool_mutenancy.git admin/tool/mutenancy
 ```
-5. Continue [standard installation](https://docs.moodle.org/500/en/Installing_Moodle)
+5. Continue [standard installation](https://docs.moodle.org/405/en/Installing_Moodle)
 
 ## Install preview of muTMS suite
 
