@@ -1,0 +1,1 @@
+Moodle™ is a trademark of Moodle Pty Ltd. MuTMS project and plugins are NOT in any way associated with or endorsed by Moodle project or any other related entities.

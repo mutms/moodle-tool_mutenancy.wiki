@@ -23,9 +23,9 @@ git clone -b MOODLE_405_STABLE https://github.com/mutms/moodle-tool_mutenancy.gi
 ```
 5. Continue [standard installation](https://docs.moodle.org/405/en/Installing_Moodle)
 
-## Install preview of muTMS suite
+## Install preview of MuTMS suite
 
-__muTMS__ is a fully open and free Training Management System, suite of plugins and patches for Moodle™ LMS.
+__MuTMS__ is a fully open and free Training Management System, a suite of plugins and patches for Moodle™ LMS.
 
 Early [preview](https://github.com/mutms/mutms), which includes multi-tenancy and other plugins, is available on 
 GitHub.

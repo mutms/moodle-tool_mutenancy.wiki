@@ -1,4 +1,4 @@
-## What is Multi-tenancy?
+# Multi-tenancy
 
 Multi-tenancy refers to the ability to create isolated entities, known as tenants, within a single instance of an LMS
 (Learning Management System). Each tenant operates independently, managing its own users, roles, appearance, courses,
