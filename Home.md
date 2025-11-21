@@ -52,3 +52,5 @@ Multi-tenancy makes it possible to handle a variety of use cases, such as:
 
 5. **Plugin and feature restrictions**  
    Some standard functionalities might not work as expected, and third-party plugins like enrolment or authentication tools may need significant adjustments.
+
+_AI-assisted writing tools were used in the preparation of this documentation._
