@@ -9,9 +9,9 @@ cd moodle
 ```
 2. Apply multi-tenancy patch
 ```shell
-git remote add mutms https://github.com/mutms/moodle.git
-git fetch mutms
-git merge mutms/patch/mutenancy/MOODLE_405_STABLE
+git remote add mutms https://github.com/mutms/patches.git
+git fetch patches
+git merge patches/patch/mutenancy/MOODLE_405_STABLE
 ```
 3. Check out tool_multib plugin
 ```shell
